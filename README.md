@@ -6,4 +6,7 @@ A Python library for calculating TOPSIS scores.
 `pip install Topsis-Rishika-102313050`
 
 ## Usage
+
 `topsis <inputDataFile> <weights> <impacts> <resultFileName>`
+
+https://pypi.org/project/Topsis-Rishika-102313050/
